@@ -8,16 +8,21 @@ enableRobotsTXT: true
 params:
   defaultTheme: "auto"
   enableEmoji: true
+  showReadingTime: true
   showToc: true
-  author: "Михаил"
 
   homeInfoParams:
-    Title: "Привет 🖐"
-    Content: "Меня зовут Михаил и я ML разработчик. Работаю в области классического машинного обучения в финтехе, также решаю задачи Object Detection. Занимаюсь компьютерной диагностикой и доработкой автомобилей Mercedes-Benz."
+    # Title: "Привет 🖐"
+    # Content: "Меня зовут Михаил и я ML разработчик. Работаю в области классического машинного обучения в финтехе, также решаю задачи Object Detection. Занимаюсь компьютерной диагностикой и доработкой автомобилей Mercedes-Benz."
+
+    Title: "Привет 🖐 Я Миша!"
+    Content: "Я ML-разработчик, работаю в области классического машинного обучения в финтехе. Обитаю в Москве. В этом блоге пишу про машинное обучение, компьютерную диагностику автомобилей и впечатления от поездок по миру."
 
   socialIcons:
     - name: "GitHub"
       url: "https://github.com/MixSP"
+    - name: "Telegram"
+      url: "https://t.me/the_russian_north"
 
   assets:
     favicon: "/favicons/favicon.ico"
