@@ -1,5 +1,6 @@
 baseURL: "https://MixSP.github.io/"
-languageCode: "ru"
+locale: "ru"
+defaultContentLanguage: "ru"
 title: "MixSP"
 theme: "PaperMod"
 
