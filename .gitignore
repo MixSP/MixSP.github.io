@@ -20,3 +20,6 @@ Thumbs.db
 # agents
 AGENTS.md
 opencode.json
+
+# Статистика
+statistics/
