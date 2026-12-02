@@ -1,15 +1,18 @@
 {{- if and (eq .Section "posts") (eq .Kind "page") }}
 {{- with site.Params.goatcounter }}
-<div class="post-meta" id="gc-views" hidden></div>
 <script>
   (function () {
-    var el = document.getElementById('gc-views')
+    var meta = document.querySelector('.post-header .post-meta')
+    if (!meta) return
+
     fetch('https://{{ . }}.goatcounter.com/counter/' + encodeURIComponent(location.pathname) + '.json')
       .then(function (r) { return r.ok ? r.json() : null })
       .then(function (d) {
         if (!d || !d.count || d.count === '0') return
+        var el = document.createElement('span')
         el.textContent = 'Просмотров: ' + d.count
-        el.hidden = false
+        if (meta.textContent.trim()) meta.appendChild(document.createTextNode('\u00a0·\u00a0'))
+        meta.appendChild(el)
       })
       .catch(function () {})
   })()
