@@ -18,6 +18,8 @@ params:
     yandex:
       SiteVerificationTag: "e9ea9b3a03d35456"
 
+  goatcounter: "mixsp"
+
   homeInfoParams:
     # Title: "Привет 🖐"
     # Content: "Меня зовут Михаил и я ML разработчик. Работаю в области классического машинного обучения в финтехе, также решаю задачи Object Detection. Занимаюсь компьютерной диагностикой и доработкой автомобилей Mercedes-Benz."
